@@ -35,7 +35,7 @@ Here you find all the needed commands to make the workshop deploy, leaving step 
 
 Remember that the Puzzle Client is running outside the 'OCP Cluster' and as such needs external access. This is provided to the broker and can be found on the GUI:
 
-![](/docs/assets/amqocpexternaladdress.png)
+![](assets/amqocpexternaladdress.png)
 
 You will need to replace the **http** with **tcp** and add the port number **:30616**
 

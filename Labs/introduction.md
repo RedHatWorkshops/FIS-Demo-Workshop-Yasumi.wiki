@@ -1,6 +1,6 @@
 # Yasumi Introduction
 
-![](/docs/assets/wood-yasumi.png)
+![](assets/wood-yasumi.png)
 
 This section is provided in order to give some background information on how the initial program started. As this program is combining high processing requirements \(calculations\) in a recursive pattern, we thought it was a good candidate to look at the possible scaling options.
 
@@ -10,11 +10,11 @@ The Yasumi Puzzle \(or pentomino\) is a game in which different kinds of blocks 
 
 The picture below shows you all the possible blocks of the puzzle:
 
-![](/docs/assets/yasumiBlocks.png)
+![](assets/yasumiBlocks.png)
 
 The picture below shows you one of the solutions:
 
-![](/docs/assets/yasumiSolution.png)
+![](assets/yasumiSolution.png)
 
 ## Help on the Internet
 
@@ -41,5 +41,5 @@ When looking at the provided optimization and solution, I added my own \(very sm
 
 Applying this last technique brought the solution time of my Java program to under 20 minutes as I only have to calculate 1/4th of the possible solutions.
 
-![](/docs/assets/mirrorSolutions.png)
+![](assets/mirrorSolutions.png)
 
