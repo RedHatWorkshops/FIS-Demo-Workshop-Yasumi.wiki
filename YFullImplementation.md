@@ -1,6 +1,6 @@
 # FIS-Yasumi
 
-![](/assets/yasumiBlocks.png "Introduction puzzle box")
+![](assets/yasumiBlocks.png "Introduction puzzle box")
 
 ## Introduction
 
