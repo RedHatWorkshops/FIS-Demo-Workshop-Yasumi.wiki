@@ -1,1 +1,1 @@
-sidebar
+[Yasumi Full Implementation](Yasumi-Full-Implementation.md)
