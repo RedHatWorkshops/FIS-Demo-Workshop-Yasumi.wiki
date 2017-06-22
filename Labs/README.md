@@ -66,7 +66,7 @@ When you want to perform the workshop outside of the Red Hat provided environmen
 
 The complete Workshop is located at:
 
-[https://github.com/tdeborge/FIS-Workshop-Yasumi](https://github.com/tdeborge/FIS-Workshop-Yasumi)
+[https://github.com/RedHatWorkshops/FIS-Demo-Workshop-Yasumi](https://github.com/RedHatWorkshops/FIS-Demo-Workshop-Yasumi)
 
 You can get this environment with the following command:
 
@@ -77,4 +77,3 @@ Once you have cloned the repository, you are set to start the Workshop.
 ## Contributions
 
 In case you would like to contribute, please Fork the repository and send in the pull requests!
-
