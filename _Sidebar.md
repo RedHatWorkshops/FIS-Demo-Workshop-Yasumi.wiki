@@ -1,1 +1,4 @@
-sidebar
+### Standalone Implementation
+* [[Yasumi Full Implementation|https://github.com/RedHatWorkshops/FIS-Demo-Workshop-Yasumi/wiki/Yasumi-Full-Implementation]]
+
+### Labs
