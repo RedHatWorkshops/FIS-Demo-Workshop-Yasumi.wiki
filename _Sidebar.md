@@ -1,1 +1,1 @@
-[Yasumi Full Implementation](Yasumi-Full-Implementation.md)
+[[Yasumi Full Implementation|Yasumi-Full-Implementation.md]]
