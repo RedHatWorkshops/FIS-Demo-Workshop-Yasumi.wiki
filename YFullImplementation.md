@@ -11,7 +11,7 @@ After many years I decided to get the program back out and test it on my current
 
 I then took the program and created some Fuse Services around it and ported that to the FIS environment running on OpenShift ... Let us see if we can beat the 3 minutes by scaling out ...
 
-![](/docs/assets/yasumiScaleOut.png "Scale-out image")
+![](assets/yasumiScaleOut.png "Scale-out image")
 
 ## Pre-Requisites
 
@@ -61,7 +61,7 @@ OCP_IP=192.168.2.71
 
 Once the script is finished, you can validate the following:
 
-![](/docs/assets/ocpdeployumentoverview.png "OpenShift Console View")
+![](assets/ocpdeployumentoverview.png "OpenShift Console View")
 
 There should be 3 Services deployed
 
@@ -69,7 +69,7 @@ There should be 3 Services deployed
 * yasumipuzzlebox
 * yasumipuzzlecalculator \(with 2 pods\)
 
-![](/Implementation/src/site/images/amqView.png "AMQ Queue Creation")
+![](assets/amqView.png "AMQ Queue Creation")
 
 In the AMQ/Fuse console, you will find the following queues created:
 
@@ -87,7 +87,7 @@ In the cloned environment, open the file:
 
 In this file, you will be able to insert the BROKERURL for your AMQ connection. Also make sure that the entry queue definition is the same as the definition in the AMQ definition in OpenShift.
 
-![](/docs/assets/amqocpexternaladdress.png)
+![](assets/amqocpexternaladdress.png)
 
 ```
 blocks.jms.username                = admin
@@ -110,13 +110,12 @@ in the target directory:
 java -jar FISGuiScaleOut-1.0.0-SNAPSHOT-jar-with-dependencies.jar
 ```
 
-![](/Implementation/src/site/images/blockguiinit.png "Init state of puzzler")
+![](assets/blockguiinit.png "Init state of puzzler")
 
 **Click on the 'New Interactive' Button** to send a start message to the Broker. The application will create a Temporary Queue to retrieve the results and close it when all solutions are received.
 
-![](/Implementation/src/site/images/tempqueueview.png "Temporary Queue View")
+![](assets/tempqueueview.png "Temporary Queue View")
 
 At the end, you can scroll through the solutions that were found.
 
-![](/Implementation/src/site/images/blockguisolution.png "blockguisolution")
-
+![](assets/blockguisolution.png "blockguisolution")
