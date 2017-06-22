@@ -1,1 +1,1 @@
-[[Yasumi Full Implementation|Yasumi-Full-Implementation.md]]
+[[Yasumi Full Implementation|https://github.com/RedHatWorkshops/FIS-Demo-Workshop-Yasumi/wiki/Yasumi-Full-Implementation]]
