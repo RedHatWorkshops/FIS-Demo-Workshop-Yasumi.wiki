@@ -42,7 +42,7 @@ Perform the following steps:
 * Select **s2i-karaf2-camel-log**![](assets/ocpboxcamelloginit.png)
 
 name: **puzzlebox                      
-**Git URL: [https://github.com/tdeborge/FIS-Workshop-Yasumi.git](https://github.com/RedHatWorkshops/FIS-Demo-Workshop-Yasumi.git)  
+**Git URL: [https://github.com/RedHatWorkshops/FIS-Demo-Workshop-Yasumi.git](https://github.com/RedHatWorkshops/FIS-Demo-Workshop-Yasumi.git)  
 Git Reference: **master**  
 Service Name: **puzzlebox**  
 Maven Build Directory:
@@ -96,4 +96,3 @@ These steps have created a running pod that is connected to our AMQ Broker that 
 ## Conclusion
 
 In the deployment process we are missing a crucial field to provide the Context Directory. Once this is Fixed, the build works fine and the container is deployed.![](assets/ocpboxpodrunning.png)
-
