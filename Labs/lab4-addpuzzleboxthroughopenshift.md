@@ -19,7 +19,7 @@ In order for the Pod to connect to the correct environment, we first need to upl
 
 ## Console Login
 
-First you need to connect to your OpenShift Environment.![](/assets/ocpLogin.png)
+First you need to connect to your OpenShift Environment.![](assets/ocpLogin.png)
 
 URL: [https://192.168.64.2:8443](https://192.168.64.2:8443)** **\(please replace the IP with your environment\)  
 Username: **openshift-dev                            
